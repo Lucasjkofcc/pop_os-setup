@@ -21,6 +21,7 @@ set -Eeuo pipefail
 #   Ollama
 #   qwen2.5:3b
 #   moondream:latest
+#   AntiGravity
 #
 # PYTHON:
 #   Python 3.14
@@ -449,6 +450,11 @@ for MODEL in "${MODELS[@]}"; do
 done
 
 info "Modelos instalados."
+
+# ---------------- ANTIGRAVITY ----------------
+section "AntiGravity"
+curl -fsSL https://antigravity.google/cli/install.sh | bash
+info "AntiGravity instalado."
 
 # ---------------- LUTRIS ----------------
 
