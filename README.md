@@ -1,0 +1,1 @@
+# Pop_os setup é um um script feito em sh para configurar e instalar coisas no Pop_os que eu uso no sistema
